@@ -1,0 +1,6 @@
+{
+  "name": "UltraIsland",
+  "description": "Dynamic Island untuk Samsung Galaxy S23 Ultra dengan animasi 120Hz halus, kustomisasi tema One UI, multitasking expand-to-click, dan efisiensi baterai AMOLED.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

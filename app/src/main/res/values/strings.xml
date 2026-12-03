@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">UltraIsland</string>
+    <string name="accessibility_service_label">UltraIsland Overlay S23 Ultra</string>
+    <string name="accessibility_service_description">Menampilkan kapsul Dynamic Island tepat di sekitar kamera punch-hole Galaxy S23 Ultra secara hemat baterai tanpa membaca isi layar Anda.</string>
+    <string name="notification_listener_label">Deteksi Notifikasi UltraIsland</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_tema">Tema One UI</string>
+    <string name="nav_kalibrasi">Kalibrasi S23</string>
+    <string name="status_aktif">Aktif</string>
+    <string name="status_belum_aktif">Perlu Izin</string>
+</resources>
